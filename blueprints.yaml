@@ -11,6 +11,11 @@ docs: "https://github.com/sommerregen/grav-plugin-mathjax/blob/master/README.md"
 bugs: "https://github.com/sommerregen/grav-plugin-mathjax/issues"
 license: "MIT/GPL"
 
+compatibility:
+  grav:
+    - '1.7'
+    - '2.0'
+
 form:
   validation: strict
 
